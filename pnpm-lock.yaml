@@ -217,8 +217,8 @@ importers:
         specifier: ^3.4.0
         version: 3.4.0
       eslint-plugin-ocavue:
-        specifier: ^0.3.0
-        version: 0.3.0(eslint@10.17.0)
+        specifier: ^0.4.0
+        version: 0.4.0(eslint@10.17.0)
       eslint-plugin-package-json:
         specifier: ^1.15.0
         version: 1.15.0(eslint@10.17.0)
@@ -1396,8 +1396,8 @@ packages:
     resolution: {integrity: sha512-4S3/9Nb7A2tiMcpzEQE9bQSlpeOz6WJkgryBuou/SA8W2x2c8Zf4j0NvTKBjv6qNhF9T79tmkecm/0CHqV0UGg==}
     engines: {node: '>=5.0.0'}
 
-  eslint-plugin-ocavue@0.3.0:
-    resolution: {integrity: sha512-RrwAuNnnL8ABaBr3UFrWhtJ+Q+F4Bv5M44GiimWmcA8rcM83n6NXVGPGpMAejWmmELeooezgBa5I2J+fmbBSHQ==}
+  eslint-plugin-ocavue@0.4.0:
+    resolution: {integrity: sha512-UgXvPghl4bEPGYWXShspiHzcvvNTCfdl+zW5VvX5GCwr7tSQyLQPuk0AtgDUiwkEV2c03duijUYq4J4D0Yi0Yg==}
     peerDependencies:
       eslint: ^10.0.0
 
@@ -3469,7 +3469,7 @@ snapshots:
 
   eslint-plugin-no-only-tests@3.4.0: {}
 
-  eslint-plugin-ocavue@0.3.0(eslint@10.17.0):
+  eslint-plugin-ocavue@0.4.0(eslint@10.17.0):
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)
 

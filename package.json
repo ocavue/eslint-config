@@ -52,7 +52,7 @@
     "eslint-plugin-command": "^4.0.0",
     "eslint-plugin-jsdoc": "^65.8.0",
     "eslint-plugin-no-only-tests": "^3.4.0",
-    "eslint-plugin-ocavue": "^0.3.0",
+    "eslint-plugin-ocavue": "^0.4.0",
     "eslint-plugin-package-json": "^1.15.0",
     "eslint-plugin-perfectionist": "^5.14.0",
     "eslint-plugin-react-hooks": "^7.1.1",
