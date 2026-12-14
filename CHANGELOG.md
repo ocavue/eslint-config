@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.27.1](https://github.com/ocavue/eslint-config/compare/v4.27.0...v4.27.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* disable `@ocavue/utils` rules in Markdown ([#589](https://github.com/ocavue/eslint-config/issues/589)) ([8cd832f](https://github.com/ocavue/eslint-config/commit/8cd832f836d74a97a4a02e532386572e723d28ac))
+
 ## [4.27.0](https://github.com/ocavue/eslint-config/compare/v4.26.0...v4.27.0) (2026-12-14)
 
 
