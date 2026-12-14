@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.27.0](https://github.com/ocavue/eslint-config/compare/v4.26.0...v4.27.0) (2026-12-14)
+
+
+### Features
+
+* update eslint-plugin-unicorn to v81 ([#585](https://github.com/ocavue/eslint-config/issues/585)) ([706609a](https://github.com/ocavue/eslint-config/commit/706609a2e2eabcd54e44d5c3d77a06c1f4a7fa27))
+
 ## [4.26.0](https://github.com/ocavue/eslint-config/compare/v4.25.0...v4.26.0) (2026-11-20)
 
 
