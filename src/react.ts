@@ -1,4 +1,5 @@
 import eslintReact from '@eslint-react/eslint-plugin'
+import ocavuePlugin from 'eslint-plugin-ocavue'
 import reactHooksPlugin from 'eslint-plugin-react-hooks'
 
 import { resolveReactOptions, type ReactOptions } from './options.js'
@@ -224,6 +225,17 @@ export function react(options?: ReactOptions): Config[] {
         // Disable this rule because of https://github.com/facebook/react/issues/34775
         // TODO: Enable this when the issue is fixed.
         'react-hooks/refs': 'off',
+      },
+    },
+
+    {
+      name: 'react-ocavue',
+      files: files,
+      plugins: {
+        ocavue: ocavuePlugin,
+      },
+      rules: {
+        'ocavue/react-one-hook-per-statement': 'warn',
       },
     },
   ]
