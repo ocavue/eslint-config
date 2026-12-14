@@ -28,6 +28,11 @@ export function markdown(): Linter.Config[] {
       'no-console': 'off',
 
       '@typescript-eslint/no-unused-vars': 'off',
+
+      // These rules need `@ocavue/utils`, which a code block cannot assume.
+      'ocavue/prefer-constant-function': 'off',
+      'ocavue/prefer-noop': 'off',
+      'ocavue/prefer-sleep': 'off',
     },
   }
 
