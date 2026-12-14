@@ -32,6 +32,9 @@ export const unicornRules: Linter.RulesRecord = {
   // Prevent recursive getters/setters from calling themselves
   'unicorn/no-accessor-recursion': 'warn',
 
+  // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v81.0.0/docs/rules/no-adjacent-block-comments.md
+  'unicorn/no-adjacent-block-comments': 'warn',
+
   // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v65.0.1/docs/rules/no-array-fill-with-reference-type.md
   'unicorn/no-array-fill-with-reference-type': 'warn',
 
@@ -101,6 +104,9 @@ export const unicornRules: Linter.RulesRecord = {
 
   // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v69.0.0/docs/rules/no-late-event-control.md
   'unicorn/no-late-event-control': 'warn',
+
+  // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v81.0.0/docs/rules/no-magic-escape-sequences.md
+  'unicorn/no-magic-escape-sequences': 'warn',
 
   // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v66.0.0/docs/rules/no-mismatched-map-key.md
   'unicorn/no-mismatched-map-key': 'warn',
@@ -252,6 +258,9 @@ export const unicornRules: Linter.RulesRecord = {
   // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v66.0.0/docs/rules/prefer-global-number-constants.md
   'unicorn/prefer-global-number-constants': 'warn',
 
+  // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v67.0.0/docs/rules/prefer-has-check.md
+  'unicorn/prefer-has-check': 'warn',
+
   // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v66.0.0/docs/rules/prefer-identifier-import-export-specifiers.md
   'unicorn/prefer-identifier-import-export-specifiers': 'warn',
 
@@ -267,8 +276,14 @@ export const unicornRules: Linter.RulesRecord = {
   // Prefer `KeyboardEvent#key` over `KeyboardEvent#keyCode`
   'unicorn/prefer-keyboard-event-key': 'error',
 
+  // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v81.0.0/docs/rules/prefer-map-get.md
+  'unicorn/prefer-map-get': 'warn',
+
   // Enforce the use of `Math.trunc` instead of bitwise operators.
   'unicorn/prefer-math-trunc': 'error',
+
+  // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v81.0.0/docs/rules/prefer-named-character-references.md
+  'unicorn/prefer-named-character-references': 'warn',
 
   // Prefer negative index over `.length - index` when possible
   'unicorn/prefer-negative-index': 'error',
@@ -293,6 +308,9 @@ export const unicornRules: Linter.RulesRecord = {
 
   // Prefer `RegExp#test()` over `String#match()` and `RegExp#exec()`
   'unicorn/prefer-regexp-test': 'warn',
+
+  // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v81.0.0/docs/rules/prefer-string-coercion.md
+  'unicorn/prefer-string-coercion': 'warn',
 
   // https://github.com/sindresorhus/eslint-plugin-unicorn/blob/v65.0.1/docs/rules/prefer-string-match-all.md
   'unicorn/prefer-string-match-all': 'error',
