@@ -193,8 +193,8 @@ importers:
         specifier: ^5.30.9
         version: 5.30.9(eslint@10.17.0)(typescript@6.0.3)
       '@eslint/markdown':
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^9.1.0
+        version: 9.1.0
       '@unocss/eslint-config':
         specifier: ^66.14.0
         version: 66.14.0(eslint@10.17.0)(typescript@6.0.3)
@@ -235,8 +235,8 @@ importers:
         specifier: ^81.0.2
         version: 81.0.2(eslint@10.17.0)(typescript@6.0.3)
       eslint-plugin-vue:
-        specifier: ^10.13.0
-        version: 10.13.0(@typescript-eslint/parser@8.75.0)(eslint@10.17.0)(vue-eslint-parser@10.5.1)
+        specifier: ^10.14.0
+        version: 10.14.0(@typescript-eslint/parser@8.75.0)(eslint@10.17.0)(vue-eslint-parser@10.5.1)
       globals:
         specifier: ^17.15.0
         version: 17.15.0
@@ -266,8 +266,8 @@ importers:
         specifier: ^0.82.0
         version: 0.82.0
       pkg-pr-new:
-        specifier: ^0.0.95
-        version: 0.0.95
+        specifier: ^0.0.96
+        version: 0.0.96
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -501,8 +501,8 @@ packages:
     resolution: {integrity: sha512-rVcxLmwSkEL3aWS3vAgsTRrQHoYE1b0XcgDtKHDJ92XOkyUpcbS/g0tUJKhvCtlEhYzgKBWsgDd+Z/aPhd166w==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@eslint/markdown@9.0.0':
-    resolution: {integrity: sha512-287jt3NwhChN7TLsWq44IB5vUAKwwNXafzLlR1CMcQK5/4mAwbwwAzqr/S7gCYRRJOSHCgGXzIV9uPCh1P810A==}
+  '@eslint/markdown@9.1.0':
+    resolution: {integrity: sha512-LTAw8cb6GD1xDL5ivJQB8hnm4XKzNayGFP7mFsGfiPP4aUc9OGtrfFiDOPyqVqpqGJQ8dPT5eOmXDN4ATMQP9Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
   '@eslint/object-schema@3.0.5':
@@ -1502,14 +1502,14 @@ packages:
       typescript:
         optional: true
 
-  eslint-plugin-vue@10.13.0:
-    resolution: {integrity: sha512-6WJaRHDEhGw+aklA2byYXtlA4Nq6JpZXRfw9OZp8lSGDcNtWcQztNSmJk11/4WyoTj9qL2/gqNZMQPL9t1lbsA==}
+  eslint-plugin-vue@10.14.0:
+    resolution: {integrity: sha512-TrP66gJuQh9IBL0QN0xV7uL/joJJosPgwo4NV5unyL9cjIJObis65NB3uDy14R+jSdh+Eyz+BsConeJCyE3zjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0
       '@typescript-eslint/parser': ^7.0.0 || ^8.0.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      vue-eslint-parser: ^10.4.2
+      vue-eslint-parser: ^10.5.1
     peerDependenciesMeta:
       '@stylistic/eslint-plugin':
         optional: true
@@ -2104,8 +2104,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pkg-pr-new@0.0.95:
-    resolution: {integrity: sha512-rpuo5k4FIEHW7A84KBGE4iNTbBxX1+ehtKSKOeRXWuxdIEQCOhSg1X8Wop0Hpn+/YYH1AoKTkHg7RZqsdsZ2zQ==}
+  pkg-pr-new@0.0.96:
+    resolution: {integrity: sha512-Bf+yC07plGl4//ojB/w8JM15+k+EXU7t5dfDTgOo5sNCAM9Ap7ZLQ9CKnqG4Pt5MuY3iIA/lc0iDz8ARJSDI9w==}
     hasBin: true
 
   pluralize@8.0.0:
@@ -2795,7 +2795,7 @@ snapshots:
       mdn-data: 2.37.2
       source-map-js: 1.2.2
 
-  '@eslint/markdown@9.0.0':
+  '@eslint/markdown@9.1.0':
     dependencies:
       '@eslint/core': 1.2.1
       '@eslint/plugin-kit': 0.7.3
@@ -3659,7 +3659,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.75.0)(eslint@10.17.0)(vue-eslint-parser@10.5.1):
+  eslint-plugin-vue@10.14.0(@typescript-eslint/parser@8.75.0)(eslint@10.17.0)(vue-eslint-parser@10.5.1):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0)
       eslint: 10.17.0(jiti@2.7.0)
@@ -4475,7 +4475,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pkg-pr-new@0.0.95: {}
+  pkg-pr-new@0.0.96: {}
 
   pluralize@8.0.0: {}
 
