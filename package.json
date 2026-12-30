@@ -44,7 +44,7 @@
   "dependencies": {
     "@eslint-community/eslint-plugin-eslint-comments": "^4.8.1",
     "@eslint-react/eslint-plugin": "^5.30.9",
-    "@eslint/markdown": "^9.0.0",
+    "@eslint/markdown": "^9.1.0",
     "@unocss/eslint-config": "^66.14.0",
     "eslint-config-flat-gitignore": "^2.4.0",
     "eslint-config-prettier": "^10.2.0",
@@ -58,7 +58,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-regexp": "^3.3.3",
     "eslint-plugin-unicorn": "^81.0.2",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "globals": "^17.15.0",
     "typescript-eslint": "^8.75.0",
     "vue-eslint-parser": "^10.5.1"
@@ -70,7 +70,7 @@
     "jiti": "^2.7.0",
     "knip": "^6.55.0",
     "oxfmt": "^0.82.0",
-    "pkg-pr-new": "^0.0.95",
+    "pkg-pr-new": "^0.0.96",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }
